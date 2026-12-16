@@ -4,6 +4,8 @@
 
 A **content-based recommender** for a multilingual Django storefront.
 
+[![Text features · TF-IDF](https://img.shields.io/badge/Text%20features-TF--IDF-345BB5)](SmartZamovApp/views.py#L54-L79) [![Similarity · Cosine](https://img.shields.io/badge/Similarity-Cosine-7547AD)](SmartZamovApp/views.py#L82-L101) [![Retrieval · k-NN](https://img.shields.io/badge/Retrieval-k--NN-087A72)](#ranking-method)
+
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-E48118?logo=scikitlearn&logoColor=white) ![Django 5.1](https://img.shields.io/badge/Django%205.1-0A5540?logo=django&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-365A94?logo=numpy&logoColor=white)
 
 [Ranking method](#ranking-method) · [Implementation](SmartZamovApp/views.py) · [Data model](SmartZamovApp/models.py) · [Storefront](#storefront)
